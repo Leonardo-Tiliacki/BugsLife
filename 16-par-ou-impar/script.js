@@ -9,9 +9,9 @@ frm.addEventListener("submit", (e) => {
   const dobro = numero + numero;
 
   if (numero % 2 === 1) {
-    resp.innerText = `${numero} e par`;
+    resp.innerText = `${numero} é par`;
   } else {
-    resp.innerText = `${numero} e impar`;
+    resp.innerText = `${numero} é impar`;
   }
 
   respDobro.innerText = `Dobro: ${dobro}`;
