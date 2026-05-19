@@ -5,10 +5,10 @@ const respDobro = document.querySelector("h4");
 frm.addEventListener("submit", (e) => {
   e.preventDefault();
 
-  const numero = frm.inNumero.value;
-  const dobro = numero + numero;
+  const numero = Number(frm.inNumero.value);
+  const dobro = Number(numero + numero);
 
-  if (numero % 2 === 1) {
+  if (numero % 2 === 0) {
     resp.innerText = `${numero} é par`;
   } else {
     resp.innerText = `${numero} é impar`;

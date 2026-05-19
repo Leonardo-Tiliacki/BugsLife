@@ -7,9 +7,9 @@ frm.addEventListener("submit", (e) => {
 
   const metros = Number(frm.inMetros.value);
 
-  const centimetros = metros * 10;
+  const centimetros = metros * 100;
   const milimetros = metros * 1000;
 
-  respCm.innerText = `${milimetros} milimetros`;
-  respMm.innerText = `${centimetros} centimetros`;
+  respCm.innerText = `${centimetros} centimetro `;
+  respMm.innerText = `${milimetros} milimitros`;
 });
